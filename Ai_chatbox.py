@@ -11,7 +11,7 @@ import pyautogui
 import os
 
 # Configure API key
-genai.configure(api_key="AIzaSyBuhBoem9Yc1_PBNh--u4nmC2mNSRvEDhQ")
+genai.configure(api_key="gemeni_api_key")
 
 
 
@@ -138,4 +138,5 @@ while True:# python test.py
         enter=False
 
     root.update() 
+
 # python test.py
